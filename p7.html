@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="p7.css">
+    <title>password generator</title>
+</head>
+<body>
+<div class="container">
+    <h2>generate a <br><span>random password</span></h2>
+    <div class="input">
+        <input type="text" id="pass" placeholder="password">
+        <img onclick="copypass()" id="copied" src="imgs/icons8-copy-24 (1).png">
+    </div>
+<div class="choose">
+    <h3><input type ="number" id="length" max="20" min="4" value="10">password length</h3>
+
+    <label><input type="checkbox" id="upper" checked>Upper</label>
+    <label><input type="checkbox" id="lower" checked>Lower</label>
+    <label><input type="checkbox" id="number" checked>Number</label>
+    <label><input type="checkbox" id="symbol" checked>Symbol</label>
+    </div>
+    <button onclick="generate()" class="btn"><img src="imgs/icons8-flash-50.png">Generate Password</button>
+</div>
+
+
+
+
+
+
+
+
+
+    <script src="p7.js"></script>
+</body>
+</html>
